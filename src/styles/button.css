@@ -1,0 +1,72 @@
+.grid{
+    grid-auto-rows: 70px;
+}
+
+.grid button{
+    height: 100%;
+    width: 100%;
+    min-width: 75px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: transform .1s ease, filter .15s ease, background-color .15s ease;
+}
+
+.grid button:hover{
+    filter: brightness(0.97);
+}
+
+.grid button:active{
+    transform: scale(.94);
+}
+
+.operator{
+    background-color: var(--accent-operator);
+    color: #ffffff;
+    font-weight: 500;
+}
+.operator:hover{
+    background-color: var(--accent-operator-hover);
+}
+
+.number{
+    background-color: var(--number-bg);
+    color: var(--text-primary);
+}
+.number:hover{
+    background-color: var(--number-hover);
+}
+
+.enter{
+    background-color: var(--accent-enter);
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 1.2rem;
+    border-radius: 24px;
+}
+.enter:hover{
+    background-color: var(--accent-enter-hover);
+}
+
+.CE{
+    background-color: var(--accent-clear);
+    color: var(--accent-clear-text);
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+.CE:hover{
+    background-color: var(--accent-clear-hover);
+}
+
+.backspace{
+    background-color: var(--accent-backspace);
+    color: var(--text-primary);
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+.backspace:hover{
+    background-color: var(--accent-backspace-hover);
+}

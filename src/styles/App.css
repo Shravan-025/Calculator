@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+
+:root{
+    --bg-page:#f5f5f7;
+    --card-bg:#ffffff;
+    --card-border: rgba(0,0,0,0.06);
+    --screen-bg:#ffffff;
+    --text-primary:#1d1d1f;
+    --text-muted:#86868b;
+    --accent-operator:#ff9500;
+    --accent-operator-hover:#ffab33;
+    --accent-enter:#007aff;
+    --accent-enter-hover:#3395ff;
+    --accent-clear:#ffe5e0;
+    --accent-clear-hover:#ffd0c7;
+    --accent-clear-text:#ff3b30;
+    --accent-backspace:#f2f2f7;
+    --accent-backspace-hover:#e5e5ea;
+    --number-bg:#f2f2f7;
+    --number-hover:#e5e5ea;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: var(--bg-page);
+    padding:20px;
+}
+
+/* Main Box*/
+.container{
+    width:100%;
+    max-width:420px;
+    background:var(--card-bg);
+    border:1px solid var(--card-border);
+    border-radius:28px;
+    padding:32px;
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.app-header{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:18px;
+}
+
+.app-icon{
+    width:20px;
+    height:20px;
+    color: var(--accent-enter);
+}
+
+.app-title{
+    font-size:0.95rem;
+    font-weight:600;
+    color: var(--text-muted);
+    letter-spacing:.2px;
+}
+
+/* headaer*/
+img{
+    display: inline;
+    height: 20px;
+}
+
+p{
+    padding: 5px;
+    display: inline;
+}
