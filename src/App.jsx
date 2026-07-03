@@ -81,7 +81,7 @@ function App() {
   return (
     <div className='container'>
       <div className="app-header">
-        <img src="../public/calculator.png"></img>
+        <img src="/calculator.png"></img>
         <p className="app-title">Calculator</p>
       </div>
       <Screen expression={expression} result={result} />
